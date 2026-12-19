@@ -6,6 +6,7 @@
 100e51c0  open  other: the original compares the two condition-code fields against tls_113f4+0x89e4 before touching the second argument, and walks both operand chains of the next tuple with the cursor in esi and the cc value in ebx; this source shares the walk in a helper and keeps the tuple in ecx, so the branches and registers of the search differ.
 100e5950  open  other: the original's late block at 0x100e59c4 picks the related node and writes the out parameter; the compiler here folds the availability test differently and cannot keep the distance result in the same registers, so the fallback paths do not come out byte-exact.
 100e59d0  open  schedule: the original keeps a redundant `cmp opcode,0x216` and a second return-one block for it; this compiler folds the two into one shared return. Everything before that point matches byte for byte.
+100e5a30  open  78% other: paused due to lack of LLM usage quota (draft whole body; 322B vs 432B, TLS/node checks and switch lowering still differ)
 100e5d80  open  other: the original walks both operand chains inline and computes the final index with a neg/sbb/and shift from the two memory flags; this source expresses both walks as one helper, so the register assignment and the branch shape of the tail differ.
 100e5f30  open  regalloc: the original loads fs:[2c] into eax and __tls_index into ecx; every source form here emits the two loads in the opposite registers. The loop body and the final clear otherwise match byte for byte.
 100e5f70  layout  -
