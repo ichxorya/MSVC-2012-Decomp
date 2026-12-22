@@ -5,7 +5,6 @@
 10150d30  open  98% layout: with counts entry=1000 bi@13.0=0:0:0 bi@33.0=0:0:0 bi@45.0=0:0:0 fill and speed off it is layout (the loops stay top-tested as in the profiled original), but no order proves it: c2 puts the second loop's blocks into two or three dead-code pieces where the original has one cold piece, and keeps a lone jmp to the return; the plain build rotates the loops and keeps 0x510 in edi. The second `return 0` is needed: written as one `if (kind == KIND_REG) { ... }` c2 saves ebx and edi before the kind test
 101ac950  open  59% other: whole body; original keeps two separate comparisons for 0xb6a..0xb73 instead of unsigned range fold
 101af070  open  93% regalloc: keeps t in esi across the fill check instead of keeping it in ecx
-10240e50  open  other: 32 KB static data initializer; not attempted
 10248d80  open  73% regalloc: the original keeps the argument array and the tuple in different registers around CgiIncAddGS
 10248dc0  open  other: the compiler clears the flags byte of the symbol differently
 10248e20  open  regalloc: `this` in ecx in the original; the build spills it into a callee-saved register.

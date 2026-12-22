@@ -3,6 +3,7 @@ cgintrin/anyconstantarg.cpp  ?CgiHasAnyConstantArg@@YIHPAVTuple@@HQAPAV1@@Z  101
 cgintrin/constantargset.cpp  ?CgiHasConstantArgSet@@YIHPAVTuple@@HQAPAV1@@Z  10150cf0
 cgintrin/shift.cpp  ?CgiShift@@YIPAVTuple@@PAV1@PAPAV1@K@Z  10155ad0
 cgintrin/copycost.cpp  ?CgiGcpuMemcpyAlignedStringWorthIt@@YIHPAVTuple@@QAPAV1@H_KH@Z  101aecb0
+cgintrin/data_init.cpp  ??0cgintrin_data_init@@QAE@XZ  10240e50  ltcg /O2
 cgintrin/allocatouch.cpp  ?CgiAllocaTouch@@YIXPAVTuple@@0@Z  10248f00
 cgintrin/simple.cpp  ?CgiExpandXabort@@YIPAVTuple@@PAV1@PAPAV1@@Z  1024a170
 cgintrin/simple.cpp  ?CgiExpandXend@@YIPAVTuple@@PAV1@PAPAV1@@Z  1024a2e0

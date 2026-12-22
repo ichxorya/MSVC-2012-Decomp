@@ -145,12 +145,3 @@ Tuple *__fastcall CgiXIntrin(Tuple *ctx, Tuple ** const args)
 {
     return ctx->dst;
 }
-
-struct cgintrin_data_init {
-    cgintrin_data_init();
-};
-
-// @ 0x10240e50 open other: 32 KB static data initializer; not attempted
-cgintrin_data_init::cgintrin_data_init()
-{
-}
